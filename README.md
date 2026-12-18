@@ -1,5 +1,6 @@
 # Enter-DM
 3D Login and Desktop Manager for Linux, written in Lazarus (Free Pascal)
+<<<<<<< HEAD
 
 # Enter-DM (LightDM + Castle Game Engine + Free Pascal)
 
@@ -75,3 +76,5 @@ sudo lightdm --test-mode --debug     # runs in a nested X server (needs Xephyr)
 - Per-user avatar loading robustness (home dir permissions for the `lightdm` user)
 - Guest and "other user" entry, shutdown/reboot via `lightdm_get_can_*`
 - Background scene, keyboard layout switcher, on-screen clock
+=======
+>>>>>>> e5ffce9715b3e3343d6e9e3b62fb724a8e37dcb0
