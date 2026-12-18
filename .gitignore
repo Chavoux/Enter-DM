@@ -1,0 +1,5 @@
+# ignore binary executable (too large)
+/enter-dm
+
+# Don't ignore enter-dm/ directory
+!enterdm/*
