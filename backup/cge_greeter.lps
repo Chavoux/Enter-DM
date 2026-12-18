@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CONFIG>
+  <ProjectSession>
+    <Version Value="12"/>
+    <BuildModes Active="Default"/>
+    <Units>
+      <Unit>
+        <Filename Value="cge_greeter.lpr"/>
+        <IsPartOfProject Value="True"/>
+        <IsVisibleTab Value="True"/>
+        <TopLine Value="10"/>
+        <CursorPos X="24" Y="51"/>
+        <UsageCount Value="81"/>
+        <Loaded Value="True"/>
+      </Unit>
+      <Unit>
+        <Filename Value="../CGEProjects/GUI/code/gameinitialize.pas"/>
+        <UnitName Value="GameInitialize"/>
+        <EditorIndex Value="-1"/>
+        <WindowIndex Value="-1"/>
+        <UsageCount Value="4"/>
+      </Unit>
+      <Unit>
+        <Filename Value="../castle_game_engine/src/window/castlewindow.pas"/>
+        <UnitName Value="CastleWindow"/>
+        <EditorIndex Value="-1"/>
+        <TopLine Value="526"/>
+        <UsageCount Value="4"/>
+      </Unit>
+      <Unit>
+        <Filename Value="greeterview.pas"/>
+        <UnitName Value="GreeterView"/>
+        <EditorIndex Value="2"/>
+        <CursorPos X="19" Y="18"/>
+        <UsageCount Value="10"/>
+        <Loaded Value="True"/>
+      </Unit>
+      <Unit>
+        <Filename Value="greeterbackend.pas"/>
+        <UnitName Value="GreeterBackend"/>
+        <EditorIndex Value="1"/>
+        <UsageCount Value="10"/>
+        <Loaded Value="True"/>
+      </Unit>
+    </Units>
+    <JumpHistory HistoryIndex="4">
+      <Position>
+        <Filename Value="cge_greeter.lpr"/>
+        <Caret Line="11" Column="44"/>
+      </Position>
+      <Position>
+        <Filename Value="cge_greeter.lpr"/>
+        <Caret Line="12" Column="56"/>
+      </Position>
+      <Position>
+        <Filename Value="greeterview.pas"/>
+        <Caret Line="36" Column="36" TopLine="18"/>
+      </Position>
+      <Position>
+        <Filename Value="greeterview.pas"/>
+        <Caret Line="37" Column="19" TopLine="20"/>
+      </Position>
+      <Position>
+        <Filename Value="greeterview.pas"/>
+        <Caret Line="36" Column="36" TopLine="19"/>
+      </Position>
+    </JumpHistory>
+    <RunParams>
+      <FormatVersion Value="2"/>
+      <Modes ActiveMode=""/>
+    </RunParams>
+  </ProjectSession>
+</CONFIG>

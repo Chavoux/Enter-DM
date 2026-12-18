@@ -1,0 +1,5 @@
+[Desktop Entry]
+Name=Enter-DM
+Comment=3D LightDM greeter built with Castle Game Engine
+Exec=/usr/local/bin/enter-dm
+Type=Application

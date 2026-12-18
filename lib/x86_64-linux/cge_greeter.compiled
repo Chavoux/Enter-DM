@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CONFIG>
+  <Compiler Value="/usr/bin/fpc" Date="1625802185"/>
+  <Params Value="-MObjFPC -Scghi -Cg -O1 -gw3 -gl -l -vewnhibq -Fi/home/boer/src/Delphi/enter-dm/lib/x86_64-linux -Fl/usr/lib/lazarus/4.0/components/lazutils -Fl/usr/lib/lazarus/4.0/components -Fu/home/boer/src/Delphi/enter-dm/ -Fu/home/boer/src/Delphi/castle_game_engine/src -Fu/home/boer/src/Delphi/castle_game_engine/packages/lazarus/lib/castle_engine_window/x86_64-linux -Fu/home/boer/src/Delphi/castle_game_engine/packages/lazarus/lib/castle_engine_base/x86_64-linux -Fu/home/boer/.lazarus/packager/units/x86_64-linux -FU/home/boer/src/Delphi/enter-dm/lib/x86_64-linux/ -FE/home/boer/src/Delphi/enter-dm/ -o/home/boer/src/Delphi/enter-dm/cge_greeter cge_greeter.lpr"/>
+  <Complete Value="False"/>
+</CONFIG>
