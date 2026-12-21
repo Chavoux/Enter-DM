@@ -22,7 +22,8 @@ var
   Mock, Lite: Boolean;
   I: Integer;
 begin
-  Mock := False;
+//  Mock := False;
+  Mock := True;
   Lite := False;
   for I := 1 to ParamCount do
   begin

@@ -7,9 +7,9 @@
       <Unit>
         <Filename Value="enter_dm.lpr"/>
         <IsPartOfProject Value="True"/>
-        <IsVisibleTab Value="True"/>
-        <CursorPos Y="58"/>
-        <UsageCount Value="28"/>
+        <TopLine Value="24"/>
+        <CursorPos X="73" Y="20"/>
+        <UsageCount Value="317"/>
         <Loaded Value="True"/>
       </Unit>
       <Unit>
@@ -17,48 +17,32 @@
         <UnitName Value="GreeterBackend"/>
         <EditorIndex Value="4"/>
         <CursorPos X="24" Y="12"/>
-        <UsageCount Value="13"/>
+        <UsageCount Value="158"/>
         <Loaded Value="True"/>
       </Unit>
       <Unit>
         <Filename Value="greeterview.pas"/>
         <UnitName Value="GreeterView"/>
+        <IsVisibleTab Value="True"/>
         <EditorIndex Value="1"/>
-        <TopLine Value="281"/>
         <CursorPos X="25" Y="298"/>
-        <UsageCount Value="13"/>
+        <UsageCount Value="158"/>
         <Loaded Value="True"/>
       </Unit>
       <Unit>
         <Filename Value="lightdmapi.pas"/>
         <UnitName Value="LightDMApi"/>
         <EditorIndex Value="5"/>
-        <TopLine Value="19"/>
         <CursorPos X="104" Y="43"/>
-        <UsageCount Value="13"/>
+        <UsageCount Value="158"/>
         <Loaded Value="True"/>
-      </Unit>
-      <Unit>
-        <Filename Value="../castle_game_engine/src/window/castlewindow.pas"/>
-        <UnitName Value="CastleWindow"/>
-        <EditorIndex Value="-1"/>
-        <TopLine Value="146"/>
-        <CursorPos X="70" Y="153"/>
-        <UsageCount Value="9"/>
-      </Unit>
-      <Unit>
-        <Filename Value="../castle_game_engine/src/common_includes/castleconf.inc"/>
-        <EditorIndex Value="-1"/>
-        <TopLine Value="429"/>
-        <CursorPos X="56" Y="463"/>
-        <UsageCount Value="9"/>
       </Unit>
       <Unit>
         <Filename Value="../castle_game_engine/src/ui/castlecontrols_label.inc"/>
         <EditorIndex Value="2"/>
         <TopLine Value="10"/>
         <CursorPos X="36" Y="32"/>
-        <UsageCount Value="13"/>
+        <UsageCount Value="158"/>
         <Loaded Value="True"/>
       </Unit>
       <Unit>
@@ -67,7 +51,7 @@
         <EditorIndex Value="3"/>
         <TopLine Value="28"/>
         <CursorPos X="3" Y="41"/>
-        <UsageCount Value="13"/>
+        <UsageCount Value="158"/>
         <Loaded Value="True"/>
       </Unit>
     </Units>

@@ -13,7 +13,7 @@ uses
 {$ENDIF}
   Classes,
   { you can add units after this }
-  SysUtils, CastleWindow, CastleUIControls, CastleRectangles, GreeterBackend, GreeterView,
+  SysUtils, CastleWindow, CastleUIControls, GreeterBackend, GreeterView,
   castle_engine_base, castle_engine_lcl, castle_engine_window;
 
 var

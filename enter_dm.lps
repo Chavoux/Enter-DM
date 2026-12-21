@@ -7,8 +7,8 @@
       <Unit>
         <Filename Value="enter_dm.lpr"/>
         <IsPartOfProject Value="True"/>
-        <TopLine Value="24"/>
-        <CursorPos X="73" Y="20"/>
+        <IsVisibleTab Value="True"/>
+        <CursorPos X="16" Y="26"/>
         <UsageCount Value="317"/>
         <Loaded Value="True"/>
       </Unit>
@@ -23,7 +23,6 @@
       <Unit>
         <Filename Value="greeterview.pas"/>
         <UnitName Value="GreeterView"/>
-        <IsVisibleTab Value="True"/>
         <EditorIndex Value="1"/>
         <CursorPos X="25" Y="298"/>
         <UsageCount Value="158"/>
@@ -55,7 +54,7 @@
         <Loaded Value="True"/>
       </Unit>
     </Units>
-    <JumpHistory HistoryIndex="12">
+    <JumpHistory HistoryIndex="20">
       <Position>
         <Filename Value="enter_dm.lpr"/>
         <Caret Line="58" Column="5" TopLine="24"/>
@@ -106,6 +105,38 @@
       <Position>
         <Filename Value="greeterview.pas"/>
         <Caret Line="291" Column="26" TopLine="274"/>
+      </Position>
+      <Position>
+        <Filename Value="enter_dm.lpr"/>
+        <Caret Line="20" Column="73" TopLine="24"/>
+      </Position>
+      <Position>
+        <Filename Value="enter_dm.lpr"/>
+        <Caret Line="24" TopLine="7"/>
+      </Position>
+      <Position>
+        <Filename Value="enter_dm.lpr"/>
+        <Caret Line="25" TopLine="7"/>
+      </Position>
+      <Position>
+        <Filename Value="enter_dm.lpr"/>
+        <Caret Line="26" TopLine="7"/>
+      </Position>
+      <Position>
+        <Filename Value="enter_dm.lpr"/>
+        <Caret Line="27" TopLine="7"/>
+      </Position>
+      <Position>
+        <Filename Value="enter_dm.lpr"/>
+        <Caret Line="33" TopLine="7"/>
+      </Position>
+      <Position>
+        <Filename Value="enter_dm.lpr"/>
+        <Caret Line="34" TopLine="7"/>
+      </Position>
+      <Position>
+        <Filename Value="enter_dm.lpr"/>
+        <Caret Line="37" TopLine="9"/>
       </Position>
     </JumpHistory>
     <RunParams>

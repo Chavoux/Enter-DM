@@ -23,6 +23,20 @@
     <RunParams>
       <FormatVersion Value="2"/>
     </RunParams>
+    <RequiredPackages>
+      <Item>
+        <PackageName Value="castle_engine_window"/>
+      </Item>
+      <Item>
+        <PackageName Value="castle_engine_lcl"/>
+      </Item>
+      <Item>
+        <PackageName Value="castle_engine_editor_components"/>
+      </Item>
+      <Item>
+        <PackageName Value="castle_engine_base"/>
+      </Item>
+    </RequiredPackages>
     <Units>
       <Unit>
         <Filename Value="enter_dm.lpr"/>
@@ -39,6 +53,11 @@
       <IncludeFiles Value="$(ProjOutDir);../castle_game_engine/src/common_includes"/>
       <UnitOutputDirectory Value="lib/$(TargetCPU)-$(TargetOS)"/>
     </SearchPaths>
+    <Linking>
+      <Debugging>
+        <DebugInfoType Value="dsDwarf3"/>
+      </Debugging>
+    </Linking>
   </CompilerOptions>
   <Debugging>
     <Exceptions>
